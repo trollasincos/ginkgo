@@ -3,5 +3,8 @@
   "build": "BETA.OS17.UI1.20261120",
   "os_version": "17",
   "ui_version": "1",
-  "url": ""
+  "url": "github.com"
+  "gapps": "github.com"
+  "boot": "github.com"
+  "root": "github.com"
 }
