@@ -1,9 +1,9 @@
 {
   "device": "ginkgo",
-  "build": "BETA.OS17.UI1.20261220",
+  "build": "BETA.OS17.UI1.20261224",
   "os_version": "17",
   "ui_version": "1",
-  "url": "https://github.com/trollasincos/ginkgo/releases/download/beta.os17.ui1.2026.12.20/update.zip",
+  "url": "https://github.com/trollasincos/ginkgo/releases/download/beta.os17.ui1.20261224/update.zip",
   "gapps": "https://github.com/trollasincos/ginkgo/releases/download/addons/gapps.zip",
   "boot": "https://github.com/trollasincos/ginkgo/releases/download/addons/boot.zip",
   "su": "https://github.com/trollasincos/ginkgo/releases/download/addons/su.zip"
